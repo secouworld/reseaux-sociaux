@@ -1,7 +1,7 @@
 # reseaux-sociaux
 
 🟦 **Catégorie :** Logiciel  
-📁 **Secteur :** Nouvelles catégories — Réseaux sociaux  
+📁 **Secteur :** Nouvelles catégories consolidées — Réseaux sociaux  
 🔗 **Lien :** https://github.com/secouworld/reseaux-sociaux
 
 ## Description
@@ -26,7 +26,7 @@ Outils de gestion et d’analyse des réseaux sociaux.
 ## Classement et suivi
 
 - **Catégorie :** Logiciel
-- **Secteur :** Nouvelles catégories — Réseaux sociaux
+- **Secteur :** Nouvelles catégories consolidées — Réseaux sociaux
 - **Lien :** https://github.com/secouworld/reseaux-sociaux
 - **Description :** Outils de gestion et d’analyse des réseaux sociaux.
 

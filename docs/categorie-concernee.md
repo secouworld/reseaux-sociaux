@@ -1,4 +1,4 @@
-# Nouvelles catégories — Réseaux sociaux
+# Nouvelles catégories consolidées — Réseaux sociaux
 
 Outils de gestion et d’analyse des réseaux sociaux.
 

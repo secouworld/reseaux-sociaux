@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calendrier éditorial gratuit et hors ligne pour préparer des brouillons sans les publier ni transmettre de données.">
+  <title>Calendrier éditorial — hors ligne</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="planner.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au calendrier</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Atelier éditorial, accueil">ATELIER<span>ÉDITORIAL</span></a>
+    <span class="offline-label">LOCAL · SANS CONNEXION</span>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <p class="eyebrow">PLANIFIER SANS AUTOMATISER</p>
+      <h1>Vos idées,<br><span>à votre rythme.</span></h1>
+      <p>Préparez vos brouillons et vos dates. Rien n’est publié, connecté à un compte ou envoyé depuis cet outil.</p>
+    </section>
+
+    <section class="planner" aria-labelledby="titre-plan">
+      <div class="section-head">
+        <div><p class="eyebrow">CALENDRIER PERSONNEL</p><h2 id="titre-plan">Nouvelle idée</h2></div>
+        <span class="local-tag">Aucune sauvegarde</span>
+      </div>
+      <form id="draft-form" class="draft-form">
+        <label for="draft-date">Date prévue</label>
+        <input id="draft-date" type="date" required>
+        <label for="draft-channel">Canal ou réseau (étiquette libre)</label>
+        <input id="draft-channel" type="text" maxlength="60" required placeholder="Ex. bulletin, vidéo, réseau…">
+        <label for="draft-title">Titre de travail</label>
+        <input id="draft-title" type="text" maxlength="120" required placeholder="Sujet ou angle de la publication">
+        <div class="label-with-count">
+          <label for="draft-copy">Brouillon</label>
+          <span id="char-count">0 caractères Unicode</span>
+        </div>
+        <textarea id="draft-copy" rows="5" maxlength="10000" required placeholder="Votre texte reste dans cet onglet."></textarea>
+        <div class="form-footer">
+          <p>Compteur indicatif; les règles diffèrent selon les services.</p>
+          <button type="submit" class="button button-primary">Ajouter au calendrier <span aria-hidden="true">+</span></button>
+        </div>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div class="section-head list-head">
+        <div><p class="eyebrow">VOTRE PLAN</p><h2>Brouillons</h2></div>
+        <span id="draft-count" class="draft-count">0 brouillon</span>
+      </div>
+      <p id="empty" class="empty">Pas encore de brouillon. Ajoutez une idée ci-dessus.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Canal</th><th>Titre et texte</th><th><span class="visually-hidden">Actions</span></th></tr></thead>
+          <tbody id="drafts"></tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button id="export" class="button button-secondary" type="button" disabled>Télécharger en CSV</button>
+        <button id="clear" class="button button-quiet" type="button" disabled>Effacer le plan</button>
+      </div>
+      <p class="privacy-note">Actualiser ou fermer cet onglet efface la liste. Aucun service externe n’est appelé.</p>
+    </section>
+    <aside class="notice">
+      <strong>Avant de publier</strong>
+      <p>Vérifiez les limites officielles du réseau, l’exactitude des informations, les droits des textes et médias, l’accessibilité du contenu et les paramètres de confidentialité. Ce calendrier n’effectue aucune publication ni modération.</p>
+      <a href="../../docs/PLANIFICATION-RESPONSABLE.md">Guide de planification responsable</a>
+    </aside>
+  </main>
+  <footer>Outil pédagogique local · Aucun compte/API · <a href="../../README.md">Documentation</a></footer>
+</body>
+</html>

@@ -1,12 +1,12 @@
 # Nouvelles catégories consolidées — Réseaux sociaux
 
-Outils de gestion et d’analyse des réseaux sociaux.
+Outils hors ligne de préparation et de planification éditoriale.
 
 **Catégorie :** Logiciel  
 **Couverture :** Publication, gestion et analytics social
 
-## Pistes prévues
+## Fonction disponible
 
-- Calendrier éditorial et indicateurs
+- `examples/calendrier-editorial/` : brouillons datés, canal, titre, décompte de caractères Unicode indicatif et export CSV.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Les brouillons restent en mémoire du navigateur et sont effacés à la fermeture/actualisation. Aucune publication, synchronisation d’API, collecte d’audience ou connexion de compte n’est implémentée. Vérifier les règles officielles du réseau avant publication.

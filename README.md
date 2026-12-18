@@ -7,21 +7,15 @@
 ## Description
 Outils de gestion et d’analyse des réseaux sociaux.
 
-## Domaines / Métiers / Consoles concernés
-- Publication
-- gestion et analytics social
+## Calendrier éditorial local
 
-## Fonctionnalités prévues
-- Calendrier éditorial et indicateurs
+`examples/calendrier-editorial/` est un outil hors ligne pour rédiger des idées de publication et les organiser par date et canal. Il affiche un décompte de caractères indicatif et exporte les brouillons en CSV. Les données restent en mémoire dans l’onglet et ne sont ni enregistrées ni transmises.
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+Ouvrir directement `examples/calendrier-editorial/index.html` dans un navigateur. Aucun compte, clé d’API, service payant ou dépendance distante n’est nécessaire.
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Voir le [guide de planification responsable](docs/PLANIFICATION-RESPONSABLE.md). L’outil ne publie pas sur un réseau, n’envoie pas de message et ne mesure aucune audience. Les limites de caractères et règles de plateforme évoluent : vérifier dans le service officiel avant publication.
+
+`RESSOURCES.md` décrit PeerTube comme un exemple libre de publication vidéo fédérée; l’hébergement, la modération et les droits des médias restent distincts.
 
 ## Classement et suivi
 
